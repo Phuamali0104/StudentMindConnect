@@ -56,7 +56,6 @@ nav.navbar::after {
     animation: smcGlow 3.5s ease-in-out infinite;
     transition: transform .35s cubic-bezier(.34,1.56,.64,1);
 }
-.navbar .logo-container:hover img { transform: scale(1.12) rotate(-6deg); }
 @keyframes smcGlow {
     0%, 100% { box-shadow: 0 0 0 3px #0b1120, 0 0 16px rgba(56,189,248,.6), 0 0 30px rgba(244,63,94,.25); }
     50%      { box-shadow: 0 0 0 3px #0b1120, 0 0 24px rgba(56,189,248,.85), 0 0 46px rgba(244,63,94,.5); }
